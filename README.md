@@ -91,3 +91,24 @@ The deployment package has not been deployed to your Cloudflare account.
 - Workers configuration: https://developers.cloudflare.com/workers/static-assets/binding/
 - Pages static HTML: https://developers.cloudflare.com/pages/framework-guides/deploy-anything/
 - Pages direct upload: https://developers.cloudflare.com/pages/get-started/direct-upload/
+
+## Manager Mode
+
+On your first visit, choose Manager Mode or Simulation Mode. Manager Mode lets you
+choose one of the 20 clubs, set one of the four strategies, train your squad, and
+play a 19-matchday season. Each club plays every opponent once.
+
+- Start with a £40m budget.
+- Training costs £8m, adds 2 strength (cap 95), and is available once per matchday.
+- Match income is £4m plus £3m for a win or £1m for a draw.
+- Season prizes are £20m plus £2m per place above 20th.
+- Bottom-three finishes end your job. Choose a new club to continue in the same league.
+- Change mode switches between separate browser saves; existing simulation saves remain intact.
+
+Manager Mode is browser-local and does not sync careers across devices.
+
+Run regression checks with Node.js (no installation needed):
+
+```sh
+node tests/manager.test.cjs
+```
