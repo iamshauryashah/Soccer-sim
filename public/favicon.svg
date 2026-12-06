@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>League Lab — crowned soccer ball</title>
+<rect width="64" height="64" rx="15" fill="#101411"/>
+<path d="m20 8 7 5 5-9 5 9 7-5-3 11H23Z" fill="#f2ce7b"/>
+<circle cx="32" cy="40" r="20" fill="#cdf879"/>
+<g fill="#101411" stroke="#101411" stroke-width="2" stroke-linejoin="round">
+<path d="m32 30 9 6-4 10H27l-4-10Z"/>
+<path d="m32 30 0-10m9 16 10-3M37 46l7 11M27 46l-7 11m3-21-10-3" fill="none"/>
+<path d="m25 21 7 5 7-5M51 34l-6 7 6 7M45 56l-10-2-3 6M19 56l10-2 3 6M13 34l6 7-6 7" fill="none"/>
+</g>
+</svg>
