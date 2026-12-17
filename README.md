@@ -112,3 +112,7 @@ Run regression checks with Node.js (no installation needed):
 ```sh
 node tests/manager.test.cjs
 ```
+
+## Required server-side Page Access
+
+The site now runs through `src/worker.js` with `assets.run_worker_first = true` and a Cloudflare service binding `AUTH_SERVICE → user-management`. Deploy using the repository's updated `wrangler.jsonc` (not a static-only Pages deployment), so requests to HTML, assets and app endpoints cannot bypass the central policy. The page key is `soccer-sim`. Guest access remains available unless an administrator changes the matrix. Without the service binding, requests fail closed (503).
